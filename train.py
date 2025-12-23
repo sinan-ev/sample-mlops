@@ -15,7 +15,7 @@ def train():
     
     os.makedirs('model',exist_ok=True)
     joblib.dump(model,'model/model.pkl')
-    
+    print("trained")
 if __name__=="__main__":
     train()
     

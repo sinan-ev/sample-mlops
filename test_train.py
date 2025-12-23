@@ -5,6 +5,7 @@ def test_train():
     train()
     model=joblib.load('model/model.pkl')
     assert model is not None
+    print("test_train")
     
 if __name__=="__main__":
     test_train()
